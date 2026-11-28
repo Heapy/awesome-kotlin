@@ -580,8 +580,8 @@ category("Projects") {
     }
     link {
       github = "DIIIUA/ForgeMind"
-      href = "https://diiiua.github.io/ForgeMind/"
-      desc = "Autonomous AI engineering workspace for Android built with Kotlin and Jetpack Compose Material 3: 56 built-in tools, dual-pane SFTP, Sora code editor with rollback diffs, Termux/Cloudflare SSH, 8-tab agent browser, and bidirectional MCP."
+      href = "https://silentfish.dev/"
+      desc = "Native Android AI workspace built with Kotlin and Jetpack Compose: 76 tools/Code Mode, assistants and scoped memory, live Termux and SSH/SFTP, files/editor, separate agent browser, voice, on-device models and MCP. Free Demo APK; paid Full capacity; GPL-3.0 source."
       setPlatforms(ANDROID)
       setTags("android", "kotlin", "compose", "material3", "ai", "ai-agents", "mcp", "ssh")
     }
