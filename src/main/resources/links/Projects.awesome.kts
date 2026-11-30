@@ -592,5 +592,12 @@ category("Projects") {
       setPlatforms(ANDROID)
       setTags("android", "kotlin", "compose", "gamepad", "controller", "vigembus")
     }
+    link {
+      github = "Bahoz420/ReNotify-App-OpenSource"
+      href = "https://re-notify.com"
+      desc = "Notification history for Android that saves every notification, including dismissed ones, and can resend any of them with its original time. Reminders, hide and silence rules, widgets and CSV export, built with Kotlin, Jetpack Compose and Room."
+      setPlatforms(ANDROID)
+      setTags("android", "kotlin", "jetpack-compose", "material3", "room", "notifications", "notification-listener")
+    }
   }
 }
