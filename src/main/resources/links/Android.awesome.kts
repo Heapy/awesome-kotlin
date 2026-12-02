@@ -757,6 +757,11 @@ category("Android") {
       desc = "An open-source Telegram video player for Android TV."
       setTags("kotlin", "compose-multiplatform", "media3", "telegram")
     }
+    link {
+      github = "paradox-kush/TuvoraMobile"
+      desc = "Free, open-source IPTV player for Android, Android TV and iOS: M3U, Xtream Codes and Stalker playlists with an EPG guide, catch-up, movies and series."
+      setTags("kotlin", "kotlin-multiplatform", "compose-multiplatform", "media3", "mpv", "iptv")
+    }
   }
   subcategory("Extensions") {
     link {
