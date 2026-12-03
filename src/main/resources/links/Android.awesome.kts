@@ -480,6 +480,12 @@ category("Android") {
   }
   subcategory("Projects") {
     link {
+      github = "Townsvilledh/free-agent"
+      desc = "Lille - free, open-source autonomous AI agent for Android: chats, runs tasks with a visible in-app browser, backs up encrypted to your own Google Drive, and carries a capped companion wallet (USD 5 per transaction, USD 20 per day). No API key, no fees."
+      setPlatforms(ANDROID)
+      setTags("android", "ai-agent", "kotlin", "jetpack-compose", "application")
+    }
+    link {
       github = "HarlonWang/TrendingAI"
       desc = "Global tech trends from GitHub Trending, Hacker News and Product Hunt, picked and summarized by AI. Built with Kotlin Multiplatform and Compose Multiplatform for Android and iOS."
       setTags("kotlin-multiplatform", "compose-multiplatform", "android", "ios", "ai")
