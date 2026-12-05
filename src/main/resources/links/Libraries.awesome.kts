@@ -990,9 +990,9 @@ category("Libraries/Frameworks") {
       setTags("orm", "postgres", "mysql", "mssql", "sqlite", "oracle")
     }
     link {
-      github = "dizitart/nitrite-database"
-      desc = "Potassium Nitrite is a kotlin extension of nitrite database, an open source nosql embedded document store with mongodb like api."
-      href = "https://github.com/dizitart/nitrite-database/tree/master/potassium-nitrite"
+      github = "nitrite/nitrite-java"
+      desc = "Potassium Nitrite is the Kotlin extension of Nitrite, an open source embedded NoSQL document database for the JVM and Android."
+      href = "https://github.com/nitrite/nitrite-java/tree/main/potassium-nitrite"
       setTags("nosql", "embedded", "documentdb", "object-storage")
     }
     link {
