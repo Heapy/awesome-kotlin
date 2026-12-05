@@ -444,6 +444,13 @@ category("Android") {
       setPlatforms(ANDROID)
       setTags("machine-learning", "on-device", "speech-recognition", "sdk")
     }
+    link {
+      github = "moonetix/moonetix-android-sdk"
+      name = "Moonetix Offerwall SDK for Android"
+      desc = "Opens the Moonetix offerwall in a locked-down WebView screen from a single-use token created by your server; Kotlin standard library only, API 21+. The offerwall is a hosted service of the Moonetix affiliate network."
+      setPlatforms(ANDROID)
+      setTags("monetization", "offerwall", "sdk")
+    }
   }
   subcategory("Frameworks") {
     link {
