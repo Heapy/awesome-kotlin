@@ -480,6 +480,13 @@ category("Android") {
   }
   subcategory("Projects") {
     link {
+      github = "Dr-SuBZeRo/WalletQ"
+      desc = "Free, open-source, offline-first Android personal finance app built with Kotlin and Jetpack Compose. Supports independent financial profiles, multi-currency accounts, income, expenses, transfers, budgets and encrypted backups."
+      setTags("kotlin", "android", "jetpack-compose", "personal-finance", "expense-tracker", "offline-first", "privacy")
+      setPlatforms(ANDROID)
+    }
+
+    link {
       github = "HarlonWang/TrendingAI"
       desc = "Global tech trends from GitHub Trending, Hacker News and Product Hunt, picked and summarized by AI. Built with Kotlin Multiplatform and Compose Multiplatform for Android and iOS."
       setTags("kotlin-multiplatform", "compose-multiplatform", "android", "ios", "ai")
