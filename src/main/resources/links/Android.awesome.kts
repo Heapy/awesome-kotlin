@@ -444,6 +444,12 @@ category("Android") {
       setPlatforms(ANDROID)
       setTags("machine-learning", "on-device", "speech-recognition", "sdk")
     }
+    link {
+      github = "KamyarTaher/attrikit-android"
+      desc = "MIT-licensed Android Kotlin web-to-app attribution SDK (API 21+) with Google Play Install Referrer, IAB TCF consent, and JitPack distribution for AttriKit (attrikit.io)."
+      setPlatforms(ANDROID)
+      setTags("android", "attribution", "analytics", "sdk")
+    }
   }
   subcategory("Frameworks") {
     link {
