@@ -428,6 +428,12 @@ category("Projects") {
       setPlatforms(JS)
       setTags("fritz2","fluent-kotlin","koin","kotlin-js","webui","examples")
     }
+    link {
+      github = "wiroai/Kotlin-Realtime"
+      desc = "Realtime voice AI example for Android with Jetpack Compose and Material 3: a live two-way voice conversation you can interrupt, live speech-to-text and streaming text-to-speech over the Wiro AI API. The auth, networking, realtime and audio layers have no Compose dependency."
+      setPlatforms(ANDROID)
+      setTags("examples", "android", "jetpack-compose", "material3", "voice-ai", "websocket")
+    }
   }
   subcategory("Idea Plugins") {
     link {
