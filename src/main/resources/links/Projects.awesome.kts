@@ -592,5 +592,11 @@ category("Projects") {
       setPlatforms(ANDROID)
       setTags("android", "kotlin", "compose", "gamepad", "controller", "vigembus")
     }
+    link {
+      github = "aspire488/Pipo"
+      desc = "An offline-first virtual pet for Android: a little robot who lives on your phone, drawn entirely in Jetpack Compose Canvas, with no ads, analytics or account."
+      setPlatforms(ANDROID)
+      setTags("android", "kotlin", "jetpack-compose", "compose-canvas", "game", "virtual-pet", "offline-first")
+    }
   }
 }
