@@ -2324,8 +2324,8 @@ category("Libraries/Frameworks") {
   subcategory("Graphics") {
     link {
       github = "sceneview/sceneview"
-      desc = "3D and AR SDK for Jetpack Compose (Filament) and SwiftUI (RealityKit). Declarative scene graph, 26+ composable node types, ARCore/ARKit integration, Kotlin Multiplatform core."
-      setTags("3d", "ar", "compose", "filament", "arcore", "realitykit", "multiplatform")
+      desc = "3D and AR for Jetpack Compose, built on Google Filament and ARCore. Declarative scene graph, glTF models, AR placement, and a Compose Multiplatform desktop viewer."
+      setTags("3d", "ar", "compose", "filament", "arcore", "multiplatform")
     }
     link {
       github = "data2viz/data2viz"
