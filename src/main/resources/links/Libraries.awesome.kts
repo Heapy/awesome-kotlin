@@ -1522,6 +1522,14 @@ category("Libraries/Frameworks") {
   }
   subcategory("Misc") {
     link {
+      github = "Autotouch-AI/autotouch-java"
+      name = "Autotouch SDK"
+      href = "https://www.autotouch.ai/docs/api/quickstart"
+      desc = "Official MIT-licensed Java and Kotlin SDK for the Autotouch AI B2B sales engagement REST API (leads, companies, and authentication)."
+      setPlatforms(JVM)
+      setTags("sdk", "api", "rest", "sales", "crm", "kotlin", "java")
+    }
+    link {
       github = "Alox1d/dateparser-kotlin"
       name = "DateParser Kotlin"
       href = "https://alox1d.github.io/dateparser-kotlin/"
