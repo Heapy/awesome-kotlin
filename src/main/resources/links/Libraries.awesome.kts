@@ -1392,6 +1392,12 @@ category("Libraries/Frameworks") {
       setPlatforms(JVM, ANDROID)
       setTags("networking", "caldav", "icalendar", "calendar", "sync", "webdav", "coroutines")
     }
+    link {
+      github = "ZANNABI-LAB/swapve"
+      desc = "OCPP 2.1 Battery Swap (Block S) for EV charging: OCPP-J framing, validation against the official JSON schemas, a coroutine session layer and a swap state machine."
+      setPlatforms(JVM)
+      setTags("ocpp", "ev charging", "protocol", "websocket", "coroutines")
+    }
   }
   subcategory("Editors") {
     link {
