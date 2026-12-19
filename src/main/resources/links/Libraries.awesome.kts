@@ -1300,6 +1300,13 @@ category("Libraries/Frameworks") {
   }
   subcategory("Code Generators") {
     link {
+      name = "RN2KMP"
+      github = "rn2kmp/compiler"
+      href = "https://rn2kmp.dev/"
+      desc = "Generates bindings for Kotlin functions and Compose Multiplatform views to migrate existing React Native apps to Kotlin Multiplatform one screen at a time."
+      setTags("kotlin multiplatform", "react native", "compose", "code-generation")
+    }
+    link {
       github = "jhipster/jhipster-kotlin"
       desc = "A scaffold generator to generate web apps or APIs using springboot and angularJS or React"
     }
