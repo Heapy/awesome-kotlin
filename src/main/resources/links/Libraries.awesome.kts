@@ -1300,6 +1300,13 @@ category("Libraries/Frameworks") {
   }
   subcategory("Code Generators") {
     link {
+      name = "Kotlin AutoMapper"
+      github = "jacksever/kotlin-automapper"
+      href = "https://jacksever.github.io/kotlin-automapper/"
+      desc = "Generates Kotlin extension functions for DTO-to-domain mapping at build time with KSP."
+      setTags("ksp", "object-mapping", "code-generation", "kotlin multiplatform")
+    }
+    link {
       github = "jhipster/jhipster-kotlin"
       desc = "A scaffold generator to generate web apps or APIs using springboot and angularJS or React"
     }
