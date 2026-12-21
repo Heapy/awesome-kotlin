@@ -2182,6 +2182,12 @@ category("Libraries/Frameworks") {
       setPlatforms(COMMON, JVM, JS, ANDROID, IOS, NATIVE)
     }
     link {
+      github = "roman-n1/actron"
+      desc = "Kotlin Multiplatform MVI with typed state machines, transition diagrams and a Compose time-travel inspector."
+      setTags("multiplatform", "architecture", "mvi", "state machine")
+      setPlatforms(COMMON, JVM, JS, ANDROID, IOS, NATIVE, WASM)
+    }
+    link {
       github = "respawn-app/FlowMVI"
       desc = "A Kotlin Multiplatform architectural framework based on coroutines with an extensive feature set, powerful plugin system and a rich DSL."
       setTags("multiplatform", "arch", "architecture", "mvi")
