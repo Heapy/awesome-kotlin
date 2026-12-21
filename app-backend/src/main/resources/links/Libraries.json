@@ -5692,6 +5692,26 @@
                     "archived": false,
                     "unsupported": false,
                     "awesome": false
+                },
+                {
+                    "name": null,
+                    "github": "rezaiyan/PassKi",
+                    "bitbucket": null,
+                    "kug": null,
+                    "href": null,
+                    "desc": "Passkeys for Kotlin Multiplatform: one API for Android, iOS and the browser.",
+                    "platforms": [],
+                    "tags": [
+                        "multiplatform",
+                        "passkeys",
+                        "webauthn",
+                        "authentication"
+                    ],
+                    "star": null,
+                    "update": null,
+                    "archived": false,
+                    "unsupported": false,
+                    "awesome": false
                 }
             ]
         },
