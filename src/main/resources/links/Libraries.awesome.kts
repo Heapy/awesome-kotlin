@@ -540,6 +540,12 @@ category("Libraries/Frameworks") {
       setTags("test", "testing", "llm", "evaluation")
       setPlatforms(COMMON, ANDROID, IOS)
     }
+    link {
+      github = "happyx94/okcassette"
+      desc = "Record OkHttp traffic to a file once, replay it in JVM and Android tests. OkHttp 5 successor to OkReplay."
+      setTags("test", "testing", "okhttp", "http", "record-replay")
+      setPlatforms(JVM, ANDROID)
+    }
   }
   subcategory("Mocks and Fakes") {
     link {
