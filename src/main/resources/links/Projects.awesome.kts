@@ -112,6 +112,12 @@ category("Projects") {
       setPlatforms(JVM)
       setTags("kotlin", "ktor", "grpc", "igaming")
     }
+    link {
+      github = "zooway-dev/zooway"
+      desc = "Self-hosted AI gateway (Apache-2.0) built with Kotlin, Spring Boot 4 / WebFlux, and PostgreSQL 15 on JDK 25 (Leyden AOT + compact headers): 13,250 TPS SSE forwarding & 3,300 TPS live PG billing on 2-core JVMs, all-in-one or K8s, with multimodal billing and portals."
+      setPlatforms(JVM)
+      setTags("ai", "llm", "gateway", "spring-boot", "webflux", "postgresql", "jdk25", "performance")
+    }
   }
   subcategory("Build tools") {
     link {
