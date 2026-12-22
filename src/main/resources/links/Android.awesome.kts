@@ -819,6 +819,12 @@ category("Android") {
       setTags("static-analysis", "room", "navigation", "hilt", "koin", "mcp")
       setPlatforms(ANDROID)
     }
+    link {
+      github = "XueHua-s/DroidXRay"
+      desc = "In-process Android debug MCP server and 113 KB browser inspector for OkHttp live mocking, Room/SQLite/SQLCipher queries, SharedPreferences/DataStore/MMKV editing, and View/Jetpack Compose UI hierarchy inspection, with a < 2 KB Release DEX no-op stub."
+      setTags("debugging", "mcp", "okhttp", "sqlite", "room", "jetpack-compose", "mmkv")
+      setPlatforms(ANDROID)
+    }
   }
   subcategory("Tests") {
     link {
