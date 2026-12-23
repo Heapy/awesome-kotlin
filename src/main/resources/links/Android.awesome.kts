@@ -757,6 +757,11 @@ category("Android") {
       desc = "An open-source Telegram video player for Android TV."
       setTags("kotlin", "compose-multiplatform", "media3", "telegram")
     }
+    link {
+      github = "chongyangzhang92-hub/codex-go"
+      setPlatforms(ANDROID)
+      setTags("ai", "codex", "agent", "shizuku", "virtual-display")
+    }
   }
   subcategory("Extensions") {
     link {
