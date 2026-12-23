@@ -480,6 +480,12 @@ category("Android") {
   }
   subcategory("Projects") {
     link {
+      github = "BEKO2210/ordo"
+      desc = "File manager for Android with music and video players, an encrypted vault, storage analysis and file commands planned by an on-device model (llama.cpp)."
+      setPlatforms(ANDROID)
+      setTags("android", "file-manager", "media3", "llama-cpp", "on-device-ai")
+    }
+    link {
       github = "HarlonWang/TrendingAI"
       desc = "Global tech trends from GitHub Trending, Hacker News and Product Hunt, picked and summarized by AI. Built with Kotlin Multiplatform and Compose Multiplatform for Android and iOS."
       setTags("kotlin-multiplatform", "compose-multiplatform", "android", "ios", "ai")
