@@ -757,6 +757,12 @@ category("Android") {
       desc = "An open-source Telegram video player for Android TV."
       setTags("kotlin", "compose-multiplatform", "media3", "telegram")
     }
+    link {
+      github = "omarourrami0-droid/skypilot-android"
+      desc = "Voice-driven AI agent for Android that sees the screen and taps, types and scrolls in your apps through AccessibilityService, with Gemini, OpenAI, Claude or a local Ollama model. Sending, calling and deleting wait for your confirmation."
+      setPlatforms(ANDROID)
+      setTags("android", "jetpack-compose", "accessibility-service", "llm", "agent")
+    }
   }
   subcategory("Extensions") {
     link {
