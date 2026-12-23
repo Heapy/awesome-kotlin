@@ -2909,5 +2909,12 @@ category("Libraries/Frameworks") {
       setTags("jetpack-compose", "compose", "compose-multiplatform", "kotlin", "ui", "dithering", "shader")
       setPlatforms(COMMON, ANDROID, JVM, IOS, WASM)
     }
+    link {
+      github = "tszones/kui"
+      href = "https://kui.tszones.com"
+      desc = "Components for Compose Multiplatform that a command copies into your project as source, built without Material."
+      setTags("jetpack-compose", "compose", "kotlin", "ui", "compose-multiplatform")
+      setPlatforms(COMMON, ANDROID, JVM, IOS, WASM)
+    }
   }
 }
