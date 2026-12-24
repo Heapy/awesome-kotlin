@@ -592,5 +592,12 @@ category("Projects") {
       setPlatforms(ANDROID)
       setTags("android", "kotlin", "compose", "gamepad", "controller", "vigembus")
     }
+    link {
+      github = "junaidman/dilobra"
+      href = "https://dilobra.mohammadjunaid.site/"
+      desc = "A Kotlin browser based on DuckDuckGo for Android that integrates a Rust ad blocker with per-site controls."
+      setPlatforms(ANDROID)
+      setTags("android", "kotlin", "browser", "privacy", "webview")
+    }
   }
 }
