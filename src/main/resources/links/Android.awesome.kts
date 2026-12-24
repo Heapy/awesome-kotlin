@@ -757,6 +757,12 @@ category("Android") {
       desc = "An open-source Telegram video player for Android TV."
       setTags("kotlin", "compose-multiplatform", "media3", "telegram")
     }
+    link {
+      github = "ProfessorEngineergit/tentako"
+      desc = "GitHub client for Android with inbox, pull request reviews, code, Actions and home screen widgets. Works offline."
+      setPlatforms(ANDROID)
+      setTags("android", "github", "jetpack-compose", "material3")
+    }
   }
   subcategory("Extensions") {
     link {
