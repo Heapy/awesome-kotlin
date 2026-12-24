@@ -759,7 +759,7 @@ category("Android") {
     }
     link {
       github = "ProfessorEngineergit/tentako"
-      desc = "GitHub client for Android with inbox, pull request reviews, code, Actions and home screen widgets. Works offline."
+      desc = "A beautiful, open source GitHub app for Android. Arrange the tabs, build your own widgets, pick a theme."
       setPlatforms(ANDROID)
       setTags("android", "github", "jetpack-compose", "material3")
     }
