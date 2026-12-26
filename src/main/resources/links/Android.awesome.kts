@@ -757,6 +757,12 @@ category("Android") {
       desc = "An open-source Telegram video player for Android TV."
       setTags("kotlin", "compose-multiplatform", "media3", "telegram")
     }
+    link {
+      github = "luozong206-beep/gaokao-physics-workbench"
+      desc = "Offline-first high school physics study workbench built with Jetpack Compose, featuring 130 textbook-grade SVG diagrams, 1,174 questions with offline KaTeX math, on-device OpenCV + ONNX OCR, and 27 interactive physics labs."
+      setPlatforms(ANDROID)
+      setTags("android", "jetpack-compose", "material3", "onnx", "opencv", "physics", "education")
+    }
   }
   subcategory("Extensions") {
     link {
