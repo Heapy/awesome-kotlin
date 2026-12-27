@@ -757,6 +757,12 @@ category("Android") {
       desc = "An open-source Telegram video player for Android TV."
       setTags("kotlin", "compose-multiplatform", "media3", "telegram")
     }
+    link {
+      github = "xianwen/flickwallet"
+      desc = "Android wallet with a Jetpack Compose interface and a Rust core called through UniFFI."
+      setTags("kotlin", "android", "jetpack-compose", "rust")
+      setPlatforms(ANDROID)
+    }
   }
   subcategory("Extensions") {
     link {
