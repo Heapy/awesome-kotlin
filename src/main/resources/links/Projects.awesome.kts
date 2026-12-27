@@ -428,6 +428,12 @@ category("Projects") {
       setPlatforms(JS)
       setTags("fritz2","fluent-kotlin","koin","kotlin-js","webui","examples")
     }
+    link {
+      github = "vpetreski/cp-deep-dive"
+      desc = "Constraint programming course in 18 chapters with OR-Tools CP-SAT, in Kotlin and Python. Includes cpsat-kt, a Kotlin DSL over CP-SAT, and a nurse scheduling app with a Ktor backend."
+      setPlatforms(JVM)
+      setTags("examples", "study", "constraint-programming", "or-tools", "dsl", "ktor")
+    }
   }
   subcategory("Idea Plugins") {
     link {
