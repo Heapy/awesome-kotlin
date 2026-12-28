@@ -819,6 +819,12 @@ category("Android") {
       setTags("static-analysis", "room", "navigation", "hilt", "koin", "mcp")
       setPlatforms(ANDROID)
     }
+    link {
+      github = "Piedmont-Ridge-Labs/TapLint"
+      desc = "Open-source Android accessibility CLI and GitHub Action built on Google's Accessibility Test Framework with 1.0x/2.0x font-scale passes, SARIF output, and annotated screenshots."
+      setTags("accessibility", "testing", "cli", "github-actions", "wcag")
+      setPlatforms(ANDROID)
+    }
   }
   subcategory("Tests") {
     link {
