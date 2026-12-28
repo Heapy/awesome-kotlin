@@ -1522,6 +1522,13 @@ category("Libraries/Frameworks") {
   }
   subcategory("Misc") {
     link {
+      github = "instabids/home-project-calculators-kt"
+      name = "Home Project Calculators Kotlin"
+      desc = "Zero-dependency Kotlin 2.1 library implementing 36 pure-math residential trade geometry and material-sizing calculators plus Open Home Quote Standard (OHQS v1.7.0) offline validators."
+      setPlatforms(JVM, ANDROID)
+      setTags("calculators", "geometry", "construction", "validation", "ohqs", "zero-dependencies")
+    }
+    link {
       github = "Alox1d/dateparser-kotlin"
       name = "DateParser Kotlin"
       href = "https://alox1d.github.io/dateparser-kotlin/"
