@@ -821,7 +821,7 @@ category("Android") {
     }
     link {
       github = "Piedmont-Ridge-Labs/TapLint"
-      desc = "Open-source Android accessibility CLI and GitHub Action built on Google's Accessibility Test Framework with 1.0x/2.0x font-scale passes, SARIF output, and annotated screenshots."
+      desc = "Open-source (Apache-2.0) Android accessibility CLI and GitHub Action that performs bounded crawls of APKs on an API 34/35 emulator using Google's Accessibility Test Framework at 1.0x/2.0x font scale, outputting HTML reports, SARIF, and annotated screenshots. Default-on anonymous telemetry sends command, version, OS, CI flag, and status (opt out with --no-telemetry, DO_NOT_TRACK=1, or TAPLINT_NO_TELEMETRY=1). Automated checks do not replace manual TalkBack testing."
       setTags("accessibility", "testing", "cli", "github-actions", "wcag")
       setPlatforms(ANDROID)
     }
