@@ -1467,6 +1467,11 @@ category("Libraries/Frameworks") {
       desc = "A syntax highlighting template for the Kotlin language in LaTeX listings."
       setTags("syntax", "highlight")
     }
+    link {
+      github = "ivan-magda/kotlin-textmate"
+      desc = "Kotlin port of vscode-textmate for Android and JVM, with a Jetpack Compose CodeBlock for syntax highlighting."
+      setTags("syntax", "highlight", "textmate", "compose")
+    }
   }
   subcategory("Game Development") {
     link {
