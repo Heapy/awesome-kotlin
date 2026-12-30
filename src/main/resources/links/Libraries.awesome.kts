@@ -1392,6 +1392,12 @@ category("Libraries/Frameworks") {
       setPlatforms(JVM, ANDROID)
       setTags("networking", "caldav", "icalendar", "calendar", "sync", "webdav", "coroutines")
     }
+    link {
+      github = "baby-zzz/kotlin2rtc"
+      desc = "IP camera protocols for Android and the JVM: WS-Discovery, ONVIF device, media and PTZ control, and the ONVIF Profile T RTSP audio backchannel with G.711, G.726, AAC and L16 in RTP."
+      setPlatforms(JVM, ANDROID)
+      setTags("networking", "onvif", "rtsp", "ip-camera", "ptz", "rtp", "coroutines")
+    }
   }
   subcategory("Editors") {
     link {
