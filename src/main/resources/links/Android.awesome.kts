@@ -757,6 +757,12 @@ category("Android") {
       desc = "An open-source Telegram video player for Android TV."
       setTags("kotlin", "compose-multiplatform", "media3", "telegram")
     }
+    link {
+      github = "LexianLix/ondune"
+      desc = "6MB native Android music client with liquid-glass vinyl UI, word-by-word bilingual lyrics, 32-bit DSP and zero ads."
+      setTags("kotlin", "jetpack-compose", "music-player", "media3", "hilt", "room")
+      setPlatforms(ANDROID)
+    }
   }
   subcategory("Extensions") {
     link {
