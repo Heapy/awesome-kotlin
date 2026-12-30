@@ -2441,6 +2441,12 @@ category("Libraries/Frameworks") {
   }
   subcategory("Data Science") {
     link {
+      github = "JetBrains/koog"
+      desc = "Kotlin framework for building AI agents by JetBrains, with multiplatform support and LLM integrations."
+      setPlatforms(JVM, ANDROID, IOS, NATIVE)
+      setTags("ai", "agents", "llm", "machine-learning")
+    }
+    link {
       name = "Kotlin for Data Science"
       desc = "Kotlin for Data Science overview page"
       href = "https://kotlinlang.org/docs/reference/data-science-overview.html"
