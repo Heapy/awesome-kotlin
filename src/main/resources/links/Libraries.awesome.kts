@@ -1310,6 +1310,11 @@ category("Libraries/Frameworks") {
       desc = "Lightweight JavaFX Framework for Kotlin/"
       setTags("javafx", "desktop", "application")
     }
+    link {
+      github = "OmixVisualization/qtjambi"
+      desc = "Qt framework for Kotlin and Java: widgets, QML/Quick, multimedia and more on desktop and Android."
+      setTags("qt", "desktop", "gui", "qml", "android")
+    }
   }
   subcategory("Http Clients") {
     link {
