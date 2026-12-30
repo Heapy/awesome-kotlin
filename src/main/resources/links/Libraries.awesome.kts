@@ -2803,6 +2803,12 @@ category("Libraries/Frameworks") {
       setPlatforms(ANDROID, NATIVE, COMMON, JVM, JS)
       setTags("logging", "multiplatform")
     }
+    link {
+      github = "baby-zzz/telemetrykit-android"
+      desc = "Privacy-first Grafana Faro client for Kotlin/JVM and Android: events, logs and errors to your own Faro receiver, with credentials and e-mail addresses removed on the device, consent and a remote off switch. Optional AndroidX companion for automatic screen, tap and crash tracking."
+      setPlatforms(JVM, ANDROID)
+      setTags("logging", "monitoring", "error-tracking", "privacy", "grafana", "faro", "analytics")
+    }
   }
   subcategory("Mail") {
     link {
