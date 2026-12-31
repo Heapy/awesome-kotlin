@@ -112,6 +112,13 @@ category("Projects") {
       setPlatforms(JVM)
       setTags("kotlin", "ktor", "grpc", "igaming")
     }
+    link {
+      name = "HailMe Platform"
+      href = "https://hailme.app/platform/"
+      desc = "Built with Kotlin and Ktor, HailMe Platform uses JetBrains Exposed for PostgreSQL access. It supports phone verification and trip dispatch with geofenced stops. HailMe uses it for push, SMS, WhatsApp, Telegram, and email notifications."
+      setPlatforms(JVM)
+      setTags("kotlin", "ktor", "exposed", "postgresql", "notifications", "dispatch")
+    }
   }
   subcategory("Build tools") {
     link {
