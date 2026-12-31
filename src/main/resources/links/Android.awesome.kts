@@ -444,6 +444,12 @@ category("Android") {
       setPlatforms(ANDROID)
       setTags("machine-learning", "on-device", "speech-recognition", "sdk")
     }
+    link {
+      github = "kantiai/kanti-tts-android"
+      desc = "Offline English text to speech with the voice inside the app, 254 KB."
+      setPlatforms(ANDROID)
+      setTags("text to speech", "tts", "voice", "accessibility")
+    }
   }
   subcategory("Frameworks") {
     link {
