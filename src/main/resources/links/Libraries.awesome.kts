@@ -2830,6 +2830,13 @@ category("Libraries/Frameworks") {
   }
   subcategory("Jetpack-Compose"){
     link {
+      github = "shayann07/liquidglass"
+      href = "https://liquidglass.shayxo.dev/"
+      desc = "Apple's Liquid Glass for Android, desktop and web: real glass that bends what is behind it, measured from an iPhone."
+      setTags("jetpack-compose", "compose", "kotlin", "ui", "compose-multiplatform", "glass", "shader")
+      setPlatforms(COMMON, ANDROID, JVM, WASM)
+    }
+    link {
       github = "composablehorizons/compose-unstyled"
       desc = "Unstyled, accessible UI primitives for Jetpack Compose and Compose Multiplatform."
       setTags("jetpack-compose", "compose", "kotlin", "ui", "compose-multiplatform", "accessibility")
