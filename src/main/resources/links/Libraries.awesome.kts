@@ -2739,6 +2739,12 @@ category("Libraries/Frameworks") {
       setPlatforms(JVM, ANDROID)
       setTags("api-client", "shopping", "e-commerce", "price-comparison")
     }
+    link {
+      github = "coho-cms/coho-delivery-sdk-jvm"
+      desc = "Delivery client for the Coho headless CMS, with a generator that writes typed Kotlin classes from your content model."
+      setPlatforms(JVM)
+      setTags("api-client", "cms", "headless-cms", "codegen")
+    }
   }
   subcategory("Internationalisation and Localization") {
     link {
